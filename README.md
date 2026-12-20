@@ -67,6 +67,9 @@ Molti Mobile показывает [три варианта в одном мас�
 
 ## Инструменты для проверки размеров
 
+- [Сравнить проход между кроватью и шкафом при открывании дверцы](https://imomot-afk.github.io/sofa-layouts/clearance/)
+- [Проверить длину сиденья между подлокотниками](https://imomot-afk.github.io/sofa-layouts/clearance/#seat)
+- [Проверить расположение стыка панелей рядом с розеткой](https://imomot-afk.github.io/sofa-layouts/clearance/#panel)
 - [Рассчитать зазоры у изголовья](https://imomot-afk.github.io/sofa-layouts/)
 - [Подобрать диван по размеру зоны](https://huggingface.co/spaces/ilamomot/sofa-layouts)
 - [Сравнить габариты и глубину сиденья](https://imomot-afk.github.io/sofa-layouts/sofas/)

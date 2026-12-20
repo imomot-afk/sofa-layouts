@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Проход между кроватью и шкафом, длина сиденья и стыки панелей | Molti Mobile</title>
+<meta name="description" content="Сравните две кровати при открытых дверцах шкафа, оцените длину дивана между подлокотниками и проверьте, где окажется стык мягких панелей относительно розетки.">
+<link rel="canonical" href="https://imomot-afk.github.io/sofa-layouts/clearance/">
+<style>
+*{box-sizing:border-box}
+html{scroll-padding-top:18px}
+body{margin:auto;max-width:1100px;padding:clamp(16px,5vw,60px);font:17px/1.53 system-ui,sans-serif;color:#183b34;background:#f8f7f1}
+header,nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 22px}
+header{font-weight:600;letter-spacing:.07em;color:#38645a;font-size:13px}
+h1,h2,h3{font:500 clamp(31px,5.6vw,65px)/1.08 Georgia,serif;letter-spacing:-.03em;margin:28px 0 18px;text-wrap:balance}
+h2{font-size:clamp(27px,4vw,43px);margin-top:0}
+h3{font-size:24px;margin:0 0 12px}
+p{max-width:76ch;margin:12px 0}
+a{color:inherit;text-underline-offset:4px}
+a:hover{text-decoration-thickness:2px}
+nav{justify-content:flex-start;font-size:15px;margin-top:24px}
+section,footer{margin-top:36px;border-top:1px solid #bdc9bc;padding-top:32px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:18px 0}
+.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,165px),1fr));gap:14px}
+label{display:flex;flex-direction:column;justify-content:space-between;gap:7px;font-size:15px}
+input{width:100%;border:1px solid #91a299;border-radius:6px;padding:10px;color:inherit;background:white;font:600 21px system-ui}
+input:invalid{border-color:#964627}
+:focus-visible{outline:3px solid #ad6d23;outline-offset:3px}
+article,.result{background:#e3ece2;padding:clamp(15px,2vw,24px);border-radius:8px}
+article .fields{grid-template-columns:1fr 1fr}
+b{font-weight:600}
+output{display:block;font-variant-numeric:tabular-nums}
+output strong{display:block;font:500 30px/1.2 Georgia,serif;margin:3px 0}
+.output{padding-top:16px}
+.output p{font-size:15px;margin:8px 0}
+button{color:white;background:#154237;border:none;border-radius:6px;font:inherit;padding:11px 16px;cursor:pointer}
+button:hover{background:#255b51}
+small,.note{font-size:14px;color:#405f56}
+.note{margin:18px 0}
+.warn{color:#8f3414}
+.scale{height:19px;border:1px solid #8da49a;background:#fff;position:relative;margin:15px 0 8px;overflow:hidden;border-radius:4px}
+.scale i{height:100%;position:absolute;top:0;left:0;background:#356e5b}
+.scale i+i{left:auto;right:0;background:repeating-linear-gradient(45deg,#c88358 0 5px,#ffe9d6 5px 8px)}
+.scale i+i+i{background:#9c3216}
+.result{margin:16px 0}
+.result output{min-height:1.55em}
+[hidden]{display:none}
+@media(max-width:665px){.grid{grid-template-columns:1fr}.fields{grid-template-columns:repeat(2,minmax(0,1fr))}body{font-size:16px}article .fields{gap:10px}label{font-size:14px}}
+@media(max-width:340px){.fields,article .fields{grid-template-columns:1fr}}
+@media print{button,nav{display:none}section,article,.result{break-inside:avoid}*{print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<header><span>MOLTI MOBILE　/　ПЛАНИРОВКА</span><a href="../">Расчёт изголовья</a></header>
+<h1>Сколько места останется между кроватью и шкафом?</h1>
+<p>Две кровати под матрас 220 × 220 см могут отличаться по длине на 26 см. При одинаковой расстановке в одной спальне дверца шкафа откроется, а в другой упрётся в изножье.</p>
+<nav aria-label="Расчёты"><a href="#bed">Кровать и шкаф</a><a href="#seat">Диван в нише</a><a href="#panel">Панели и розетка</a></nav>
+<noscript><p>Для пересчёта своих размеров включите JavaScript. Примеры и формулы доступны ниже.</p></noscript>
+<main>
+<section id="bed">
+<h2>Сравнение двух кроватей</h2>
+<p>Измерьте расстояние от стены за изголовьем до фасада закрытого шкафа напротив. Отдельно измерьте, насколько выдвигается ящик или выступает распахнутая дверца в сторону кровати. Для раздвижного фасада без выступов оставьте ноль.</p>
+<form id="beds">
+<div class="grid">
+<label>От стены до фасада, см<input name="zone" type="number" step="0.1" min="0.1" max="10000" value="300" required></label>
+<label>Выступ при открывании, см<input name="swing" type="number" step="0.1" min="0" max="10000" value="40" required></label>
+</div>
+<p class="note">В поле «Выступ за основание» внесите расстояние от стены до начала основания, включая отступ от плинтуса и толщину изголовья за кроватью. Если в длину уже включены все эти выступы, укажите ноль.</p>
+<div class="grid">
+<article>
+<h3>Вариант А</h3>
+<div class="fields">
+<label>Длина основания А, см<input name="lengthA" type="number" step="0.1" min="0.1" max="10000" value="240" required></label>
+<label>Выступ за основание А, см<input name="extraA" type="number" step="0.1" min="0" max="10000" value="0" required></label>
+</div>
+<div class="output" aria-live="polite">
+<output id="outA">При закрытом шкафе 60 см. При открытом 20 см.</output>
+<div aria-hidden="true" class="scale" id="barA"><i style="width:80%"></i><i style="width:13.333%"></i><i></i></div>
+</div>
+</article>
+<article>
+<h3>Вариант Б</h3>
+<div class="fields">
+<label>Длина основания Б, см<input name="lengthB" type="number" step="0.1" min="0.1" max="10000" value="266" required></label>
+<label>Выступ за основание Б, см<input name="extraB" type="number" step="0.1" min="0" max="10000" value="0" required></label>
+</div>
+<div class="output" aria-live="polite">
+<output id="outB">При закрытом шкафе 34 см. При открывании не хватает 6 см.</output>
+<div aria-hidden="true" class="scale" id="barB"><i style="width:88.667%"></i><i style="width:13.333%"></i><i style="right:11.333%;width:2%"></i></div>
+</div>
+</article>
+</div>
+<p class="note">По шкале слева направо идут кровать с отступом (зелёный), свободное место (белый) и зона открывания (штриховка). Красным показано пересечение. Шкала ограничена расстоянием до фасада.</p>
+<button type="reset">Вернуть пример с двумя кроватями</button>
+</form>
+<p>Вычтите из расстояния до шкафа длину основания и выступ за ним. Затем вычтите ход дверцы или ящика. Нулевой результат означает касание. Положительный остаток ещё нужно проверить на удобство прохода.</p>
+<p>В <a href="https://moltimobile.ru/krovati-nestandartnyh-razmerov-na-zakaz/#po-planu">предварительных расчётах Molti Mobile</a> основание Essenza занимает около 233 × 240 см, Cenere &amp; Cuoio около 252 × 266 см. При расстоянии до шкафа 300 см без дополнительных выступов остаётся примерно 60 и 34 см. При условном ходе ящика 40 см остаётся 20 см в варианте А, в варианте Б не хватает 6 см.</p>
+<p class="note">Проверка по одной оси предполагает, что дверца и кровать расположены друг напротив друга. Для смещённой створки проверьте дугу открывания на плане. Ширину изголовья, выступ ручек и монтажные зазоры нужно сверить отдельно.</p>
+</section>
+<section id="seat">
+<h2>Длина сиденья между подлокотниками</h2>
+<p>Укажите ширину дивана после вычета монтажных зазоров в нише. Для открытого края введите ноль. Снимайте все размеры на одной линии, особенно если подлокотник расширяется к спинке.</p>
+<form id="arms">
+<div class="fields">
+<label>Ширина дивана, см<input name="sofa" type="number" min="0.1" max="10000" step="0.1" value="220" required></label>
+<label>Левый подлокотник, см<input name="leftArm" type="number" min="0" max="10000" step="0.1" value="25" required></label>
+<label>Правый подлокотник, см<input name="rightArm" type="number" min="0" max="10000" step="0.1" value="25" required></label>
+</div>
+<div class="result"><output id="sofaResult" aria-live="polite">Между боковинами 170 см.</output></div>
+<button type="reset">Вернуть пример с диваном</button>
+</form>
+<p>Из 220 см вычитаются две боковины по 25 см. Остаётся 170 см. Если оставить одну боковину и сохранить внешний габарит, получится 195 см. Так устроен <a href="https://moltimobile.ru/divany-bez-podlokotnikov-na-zakaz/#sole-foriver">вариант с одним открытым торцом</a>. Скругления, подушки и встроенные столики могут сократить полезную длину.</p>
+</section>
+<section id="panel">
+<h2>Стык мягких панелей рядом с розеткой</h2>
+<p>Введите ширину участка обивки и положение центра рамки относительно его левого края. Калькулятор ищет ближайшую вертикальную вставку между равными секциями. Для тонкого шва можно взять нулевую ширину вставки.</p>
+<form id="panels">
+<div class="fields">
+<label>Ширина участка, см<input name="wall" type="number" min="0.1" max="10000" step="0.1" value="300" required></label>
+<label>Число секций<input name="count" type="number" min="2" max="100" step="1" value="4" required></label>
+<label>До центра рамки, см<input name="center" type="number" min="0" max="10000" step="0.1" value="50" required></label>
+<label>Ширина рамки, см<input name="frame" type="number" min="0.1" max="10000" step="0.1" value="16" required></label>
+<label>Ширина вставки, см<input name="trim" type="number" min="0" max="10000" step="0.1" value="0" required></label>
+</div>
+<div class="result"><output id="panelResult" aria-live="polite">Ближайшая ось в 75 см слева. До края рамки 17 см.</output></div>
+<button type="reset">Вернуть пример с панелями</button>
+</form>
+<p>На стене 300 см при четырёх равных секциях первая ось проходит в 75 см от края. Рамка шириной 16 см с центром на 50 см заканчивается на 58 см. От неё до оси остаётся 17 см. При шести секциях первый стык пройдёт по центру рамки.</p>
+<p class="note">Из расстояния между центрами вычитаются половины ширины рамки и вставки. При округлении до сотых долей сантиметра вывод о пересечении определяется по исходным значениям. Для <a href="https://moltimobile.ru/myagkie_paneli_s_latynnymi_vstavkami/#ramka">чертежа стены</a> дополнительно нужны монтажный зазор, фактическое положение рамки и толщина обивки. Для наклонных линий расчёт неприменим.</p>
+</section>
+</main>
+<footer><nav aria-label="Связанные материалы"><a href="../">Размеры изголовья</a><a href="../sofas/">Размеры диванов</a><a href="https://github.com/imomot-afk/sofa-layouts">Код и примеры</a><a href="https://github.com/imomot-afk/furniture-brief">Задание на расчёт</a></nav></footer>
+<script src="measure.js"></script>
+</body>
+</html>
